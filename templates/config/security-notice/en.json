@@ -3,6 +3,9 @@
   "title": "{{subject}}",
   "subject": "{{subject}}",
   "content_lines": [],
+  "show_cta": false,
+  "cta_url": "",
+  "cta_label": "",
   "recipient_email": "",
   "security_notification": true,
   "is_ops": false
